@@ -1,0 +1,28 @@
+# Free programs that work the way they used to
+
+No account, no subscription, no adverts. Everything here is open source.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/CosmicSharts/Heptane"><img src="pictures/heptane.jpg" alt="The Heptane desktop with the Start menu open"></a>
+
+### [Heptane](https://github.com/CosmicSharts/Heptane)
+
+A free system for your computer that looks and works like Windows 7 Professional, built on Ubuntu 26.04 LTS. It comes with an office suite, a photo editor, games and gadgets.
+
+**[Download](https://github.com/CosmicSharts/Heptane/releases/latest)** · [Picture tour](https://github.com/CosmicSharts/Heptane/blob/main/docs/TOUR.md) · [How to install it](https://github.com/CosmicSharts/Heptane/blob/main/docs/INSTALL.md)
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/CosmicSharts/Papermoth"><img src="pictures/papermoth.jpg" alt="A document open in Papermoth"></a>
+
+### [Papermoth](https://github.com/CosmicSharts/Papermoth)
+
+A free PDF editor for Mac, Windows, Linux and the browser. Edit text and pictures, fill in forms, sign, combine, redact and convert. Your files stay on your computer.
+
+**[Download](https://github.com/CosmicSharts/Papermoth/releases/latest)**
+</td>
+</tr>
+</table>
+
+Something not working, or an idea? Open an issue on [Heptane](https://github.com/CosmicSharts/Heptane/issues) or [Papermoth](https://github.com/CosmicSharts/Papermoth/issues).
