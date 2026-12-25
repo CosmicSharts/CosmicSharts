@@ -23,6 +23,19 @@ A free PDF editor for Mac, Windows, Linux and the browser. Edit text and picture
 **[Download](https://github.com/CosmicSharts/Papermoth/releases/latest)**
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/CosmicSharts/Engine-Room"><img src="pictures/engine-room.jpg" alt="Engine Room's overview, with a brass dial and glass tubes"></a>
+</td>
+<td width="50%" valign="top">
+
+### [Engine Room](https://github.com/CosmicSharts/Engine-Room)
+
+A free activity monitor for Macs with Apple silicon. See what every program is doing, what it costs in power and memory, what starts by itself, and what you can do about it.
+
+**[Download](https://github.com/CosmicSharts/Engine-Room/releases/latest)**
+</td>
+</tr>
 </table>
 
-Something not working, or an idea? Open an issue on [Heptane](https://github.com/CosmicSharts/Heptane/issues) or [Papermoth](https://github.com/CosmicSharts/Papermoth/issues).
+Something not working, or an idea? Open an issue on [Heptane](https://github.com/CosmicSharts/Heptane/issues), [Papermoth](https://github.com/CosmicSharts/Papermoth/issues) or [Engine Room](https://github.com/CosmicSharts/Engine-Room/issues).
