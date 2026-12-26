@@ -43,6 +43,17 @@ A free restorer for old family tapes, for Mac, Windows and Linux. Drop in a VHS 
 **[Download](https://github.com/CosmicSharts/respool/releases/latest)**
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/CosmicSharts/Seven"><img src="pictures/seven.jpg" alt="The Seven desktop on Windows 11, with the Start menu open"></a>
+
+### [Seven](https://github.com/CosmicSharts/Seven)
+
+A free Windows 7 style desktop for Windows 11. Glass taskbar, the old Start menu and Control Panel, a dark mode and no nagging, while your Windows 11 programs and drivers keep working. New, and only tried in virtual machines so far.
+
+**[Download](https://github.com/CosmicSharts/Seven/releases/latest)**
+</td>
+</tr>
 </table>
 
-Something not working, or an idea? Open an issue on [Heptane](https://github.com/CosmicSharts/Heptane/issues), [Papermoth](https://github.com/CosmicSharts/Papermoth/issues), [Engine Room](https://github.com/CosmicSharts/Engine-Room/issues) or [Respool](https://github.com/CosmicSharts/respool/issues).
+Something not working, or an idea? Open an issue on [Heptane](https://github.com/CosmicSharts/Heptane/issues), [Papermoth](https://github.com/CosmicSharts/Papermoth/issues), [Engine Room](https://github.com/CosmicSharts/Engine-Room/issues), [Respool](https://github.com/CosmicSharts/respool/issues) or [Seven](https://github.com/CosmicSharts/Seven/issues).
