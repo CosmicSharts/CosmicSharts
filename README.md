@@ -26,8 +26,6 @@ A free PDF editor for Mac, Windows, Linux and the browser. Edit text and picture
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/CosmicSharts/Engine-Room"><img src="pictures/engine-room.jpg" alt="Engine Room's overview, with a brass dial and glass tubes"></a>
-</td>
-<td width="50%" valign="top">
 
 ### [Engine Room](https://github.com/CosmicSharts/Engine-Room)
 
@@ -35,7 +33,16 @@ A free activity monitor for Macs with Apple silicon. See what every program is d
 
 **[Download](https://github.com/CosmicSharts/Engine-Room/releases/latest)**
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/CosmicSharts/respool"><img src="pictures/respool.jpg" alt="Respool's window, with a worn tape on the left of the line and the restored film on the right"></a>
+
+### [Respool](https://github.com/CosmicSharts/respool)
+
+A free restorer for old family tapes, for Mac, Windows and Linux. Drop in a VHS or camcorder file, press one button, and get a clean modern film. No AI, so it never invents a face.
+
+**[Download](https://github.com/CosmicSharts/respool/releases/latest)**
+</td>
 </tr>
 </table>
 
-Something not working, or an idea? Open an issue on [Heptane](https://github.com/CosmicSharts/Heptane/issues), [Papermoth](https://github.com/CosmicSharts/Papermoth/issues) or [Engine Room](https://github.com/CosmicSharts/Engine-Room/issues).
+Something not working, or an idea? Open an issue on [Heptane](https://github.com/CosmicSharts/Heptane/issues), [Papermoth](https://github.com/CosmicSharts/Papermoth/issues), [Engine Room](https://github.com/CosmicSharts/Engine-Room/issues) or [Respool](https://github.com/CosmicSharts/respool/issues).
